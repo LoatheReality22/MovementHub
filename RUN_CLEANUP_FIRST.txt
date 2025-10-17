@@ -1,0 +1,41 @@
+QUICK CLEANUP INSTRUCTIONS - HYAMFINALITY PROJECT
+==================================================
+
+✅ I have completed the following for you:
+
+1. CREATED cleanup.bat script in your project folder
+2. UPDATED vercel.json with optimized settings
+3. CREATED .vercelignore to exclude unnecessary files
+4. OPTIMIZED package.json (removed unnecessary dev dependencies)
+
+⚡ TO FINISH THE CLEANUP (1 simple step):
+
+Double-click the cleanup.bat file in:
+C:\Users\holli\Downloads\HyamFinality-master\HyamFinality-master\cleanup.bat
+
+OR
+
+Open Command Prompt and run:
+cd C:\Users\holli\Downloads\HyamFinality-master\HyamFinality-master
+cleanup.bat
+
+This will automatically remove:
+- plugins folder ✓
+- node_modules folder ✓
+- .git folder ✓
+- test files ✓
+- cache folders ✓
+- lock files ✓
+
+🚀 THEN DEPLOY TO VERCEL:
+
+Option 1 - Vercel CLI:
+npm install -g vercel
+vercel
+
+Option 2 - Drag & Drop:
+1. Zip the cleaned folder
+2. Go to vercel.com
+3. Drag and drop the zip file
+
+Your project is ready for deployment!

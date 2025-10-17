@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+plugins/
+vendor/
+
+# Testing
+coverage/
+test/
+tests/
+__tests__/
+*.test.*
+*.spec.*
+vitest.config.ts
+
+# Build outputs
+build/
+dist/
+.react-router/
+__create/
+
+# Version control
+.git/
+.git.backup/
+.github/
+.gitlab/
+
+# Lock files (Vercel generates its own)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Backup files
+*.backup
+*.bak
+*~
